@@ -1,0 +1,153 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Cabeçalho */
+.hero {
+  position: relative;
+  background: linear-gradient(to bottom, #5865F2, #99AAB5);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+  color: white;
+}
+
+.hero img {
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin-bottom: 30px;
+}
+
+.buttons {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.btn {
+  padding: 14px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.btn.white {
+  background-color: white;
+  color: black;
+}
+
+.btn.dark {
+  background-color: black;
+  color: white;
+}
+
+/* Seções */
+.feature {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 100vh;
+  padding: 0 5vw;
+  gap: 5vw;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.feature.reverse {
+  flex-direction: row-reverse;
+}
+
+.feature img {
+  flex: 1;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.feature .text {
+  flex: 1;
+  max-width: 100%;
+}
+
+.feature h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.feature p {
+  font-size: 1.2rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Responsivo para tablets e celulares */
+@media (max-width: 1024px) {
+  .feature,
+  .feature.reverse {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .feature img,
+  .feature .text {
+    width: 100%;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* Responsivo para celulares menores (iPhone 13 Pro Max incluído) */
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero p {
+    font-size: 0.95rem;
+  }
+
+  .feature h2 {
+    font-size: 1.8rem;
+  }
+
+  .feature p {
+    font-size: 1rem;
+  }
+
+  .btn {
+    font-size: 0.95rem;
+    padding: 12px 20px;
+  }
+}
